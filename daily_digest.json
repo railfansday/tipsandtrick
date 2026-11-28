@@ -1,16 +1,17 @@
 {
-  "generatedAt": "2026-11-28T15:05:29.300093",
-  "totalArticles": 295,
+  "generatedAt": "2026-11-28T23:23:56.772671",
+  "totalArticles": 300,
   "categoryBreakdown": {
-    "General": 292,
+    "General": 296,
+    "AI & Tech": 1,
     "EV & Auto": 1,
     "Business & Policy": 2
   },
   "topSources": {
-    "Apartmenttherapy": 112,
+    "Apartmenttherapy": 116,
     "Remodelista": 47,
     "Houzz": 46,
-    "Witanddelight": 35,
+    "Witanddelight": 36,
     "Stylebyemilyhenderson": 15,
     "Chrislovesjulia": 13,
     "Jenniferrizzo": 12,
@@ -18,6 +19,36 @@
     "Jacquelynclark": 5
   },
   "latestHeadlines": [
+    {
+      "id": 300,
+      "title": "47 of the Best Twin Cities Shops That Make Gifting Easy",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/47-of-the-best-twin-cities-shops-that-make-gifting-easy-300.html",
+      "category": "General"
+    },
+    {
+      "id": 299,
+      "title": "This Chic Exclusive Holiday Collection Is on Sale and Selling Fast",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/this-chic-exclusive-holiday-collection-is-on-sale-and-selling-fas-299.html",
+      "category": "General"
+    },
+    {
+      "id": 298,
+      "title": "Breaking: I Tested This Cloud-Like Modular Sectional for Months — and It’s the Most Comfortable Sofa I’ve Ever Owned",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/breaking-i-tested-this-cloud-like-modular-sectional-for-months-an-298.html",
+      "category": "AI & Tech"
+    },
+    {
+      "id": 297,
+      "title": "She Wanted the Green ’50s Tiles to Be This Bathroom’s Star — Bold Red Paint Added Drama",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/she-wanted-the-green-50s-tiles-to-be-this-bathrooms-star-bold-red-297.html",
+      "category": "General"
+    },
+    {
+      "id": 296,
+      "title": "I Look at Houses All Day, and I’ve Seen This IKEA Sofa in So Many Homes",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/i-look-at-houses-all-day-and-ive-seen-this-ikea-sofa-in-so-many-h-296.html",
+      "category": "General"
+    },
     {
       "id": 295,
       "title": "Whales: Giants of the Ocean",
@@ -46,36 +77,6 @@
       "id": 291,
       "title": "Breaking: Current Obsessions: Après Feast",
       "url": "https://railfansday.github.io/tipsandtrick/artikel/breaking-current-obsessions-aprs-feast-291.html",
-      "category": "General"
-    },
-    {
-      "id": 290,
-      "title": "7 Ways to Stop Tidying Up for a Healthier Garden (8 photos)",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/7-ways-to-stop-tidying-up-for-a-healthier-garden-8-photos-290.html",
-      "category": "General"
-    },
-    {
-      "id": 289,
-      "title": "Industry News: I Replaced My 2015 Kindle with the New Amazon Kindle Aluminum",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/industry-news-i-replaced-my-2015-kindle-with-the-new-amazon-kindl-289.html",
-      "category": "General"
-    },
-    {
-      "id": 288,
-      "title": "Anthropologie and Terrain Just Made Christmas Decorating Feel Magical Again",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/anthropologie-and-terrain-just-made-christmas-decorating-feel-mag-288.html",
-      "category": "General"
-    },
-    {
-      "id": 287,
-      "title": "Latest Update: This Luxuriously Soft Blanket Is Just Like That Insta-Famous Option, But Less Expensive (and It’s on Black Friday Sale!)",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/latest-update-this-luxuriously-soft-blanket-is-just-like-that-ins-287.html",
-      "category": "General"
-    },
-    {
-      "id": 286,
-      "title": "Latest Update: Instead of Replacing My Dark Wood Kitchen Cabinets, I Changed Everything Else",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/latest-update-instead-of-replacing-my-dark-wood-kitchen-cabinets--286.html",
       "category": "General"
     }
   ]
