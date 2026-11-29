@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-28T23:23:56.772671",
-  "totalArticles": 300,
+  "generatedAt": "2026-11-29T05:45:16.235412",
+  "totalArticles": 301,
   "categoryBreakdown": {
-    "General": 296,
+    "General": 297,
     "AI & Tech": 1,
     "EV & Auto": 1,
     "Business & Policy": 2
@@ -16,9 +16,15 @@
     "Chrislovesjulia": 13,
     "Jenniferrizzo": 12,
     "Themakerista": 10,
-    "Jacquelynclark": 5
+    "Jacquelynclark": 6
   },
   "latestHeadlines": [
+    {
+      "id": 301,
+      "title": "Breaking: FortuneJack Test 2024 – Der komplette Guide für österreichische Spieler",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/breaking-fortunejack-test-2024-der-komplette-guide-fr-sterreichis-301.html",
+      "category": "General"
+    },
     {
       "id": 300,
       "title": "47 of the Best Twin Cities Shops That Make Gifting Easy",
@@ -71,12 +77,6 @@
       "id": 292,
       "title": "Extremely Comfortable And Festive Holiday Party Outfit Ideas",
       "url": "https://railfansday.github.io/tipsandtrick/artikel/extremely-comfortable-and-festive-holiday-party-outfit-ideas-292.html",
-      "category": "General"
-    },
-    {
-      "id": 291,
-      "title": "Breaking: Current Obsessions: Après Feast",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/breaking-current-obsessions-aprs-feast-291.html",
       "category": "General"
     }
   ]
