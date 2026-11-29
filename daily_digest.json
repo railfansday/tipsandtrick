@@ -1,24 +1,66 @@
 {
-  "generatedAt": "2026-11-29T05:45:16.235412",
-  "totalArticles": 301,
+  "generatedAt": "2026-11-29T15:06:35.418667",
+  "totalArticles": 308,
   "categoryBreakdown": {
-    "General": 297,
+    "General": 304,
     "AI & Tech": 1,
     "EV & Auto": 1,
     "Business & Policy": 2
   },
   "topSources": {
-    "Apartmenttherapy": 116,
+    "Apartmenttherapy": 119,
+    "Houzz": 48,
     "Remodelista": 47,
-    "Houzz": 46,
     "Witanddelight": 36,
-    "Stylebyemilyhenderson": 15,
+    "Stylebyemilyhenderson": 16,
     "Chrislovesjulia": 13,
     "Jenniferrizzo": 12,
     "Themakerista": 10,
-    "Jacquelynclark": 6
+    "Jacquelynclark": 7
   },
   "latestHeadlines": [
+    {
+      "id": 308,
+      "title": "Latest Update: I Made My Tan, Grimy Bathroom Feel Like a Cozy Extension of the Living Room",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/latest-update-i-made-my-tan-grimy-bathroom-feel-like-a-cozy-exten-308.html",
+      "category": "General"
+    },
+    {
+      "id": 307,
+      "title": "Breaking: See How I Tested 4 Ways to Clean Greasy Oven Racks",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/breaking-see-how-i-tested-4-ways-to-clean-greasy-oven-racks-307.html",
+      "category": "General"
+    },
+    {
+      "id": 306,
+      "title": "Zooma казино: методы пополнения и вывода, быстрые выплаты и удобство",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/zooma-306.html",
+      "category": "General"
+    },
+    {
+      "id": 305,
+      "title": "Inviting Outdoor Rooms Ground a 1751 Newly introduced England Home (14 photos)",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/inviting-outdoor-rooms-ground-a-1751-newly-introduced-england-hom-305.html",
+      "category": "General"
+    },
+    {
+      "id": 304,
+      "title": "This Wool Rug from West Elm Is Colorful and Easy to Clean",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/this-wool-rug-from-west-elm-is-colorful-and-easy-to-clean-304.html",
+      "category": "General"
+    },
+    {
+      "id": 303,
+      "title": "The 10 Most Popular New Kitchens of 2026 (10 photos)",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/the-10-most-popular-new-kitchens-of-2026-10-photos-303.html",
+      "category": "General"
+    },
+    {
+      "id": 302,
+      "title": "The Link Up: Em’s New Favorite Comfortable Boots That Are On Sale, A Sweater Caitlin Can’t Stop Wearing, And A Helpful Energy Booster",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/the-link-up-ems-new-favorite-comfortable-boots-that-are-on-sale-a-302.html",
+      "category": "General"
+    },
     {
       "id": 301,
       "title": "Breaking: FortuneJack Test 2024 – Der komplette Guide für österreichische Spieler",
@@ -35,48 +77,6 @@
       "id": 299,
       "title": "This Chic Exclusive Holiday Collection Is on Sale and Selling Fast",
       "url": "https://railfansday.github.io/tipsandtrick/artikel/this-chic-exclusive-holiday-collection-is-on-sale-and-selling-fas-299.html",
-      "category": "General"
-    },
-    {
-      "id": 298,
-      "title": "Breaking: I Tested This Cloud-Like Modular Sectional for Months — and It’s the Most Comfortable Sofa I’ve Ever Owned",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/breaking-i-tested-this-cloud-like-modular-sectional-for-months-an-298.html",
-      "category": "AI & Tech"
-    },
-    {
-      "id": 297,
-      "title": "She Wanted the Green ’50s Tiles to Be This Bathroom’s Star — Bold Red Paint Added Drama",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/she-wanted-the-green-50s-tiles-to-be-this-bathrooms-star-bold-red-297.html",
-      "category": "General"
-    },
-    {
-      "id": 296,
-      "title": "I Look at Houses All Day, and I’ve Seen This IKEA Sofa in So Many Homes",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/i-look-at-houses-all-day-and-ive-seen-this-ikea-sofa-in-so-many-h-296.html",
-      "category": "General"
-    },
-    {
-      "id": 295,
-      "title": "Whales: Giants of the Ocean",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/whales-giants-of-the-ocean-295.html",
-      "category": "General"
-    },
-    {
-      "id": 294,
-      "title": "Ditch Flowers — This Is the Holiday Hosting Gift I’ll Be Bringing to Every Party",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/ditch-flowers-this-is-the-holiday-hosting-gift-ill-be-bringing-to-294.html",
-      "category": "General"
-    },
-    {
-      "id": 293,
-      "title": "I’m a Bookworm, and This Unexpected Kitchen Find Is My Latest Favorite Thing",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/im-a-bookworm-and-this-unexpected-kitchen-find-is-my-latest-favor-293.html",
-      "category": "General"
-    },
-    {
-      "id": 292,
-      "title": "Extremely Comfortable And Festive Holiday Party Outfit Ideas",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/extremely-comfortable-and-festive-holiday-party-outfit-ideas-292.html",
       "category": "General"
     }
   ]
