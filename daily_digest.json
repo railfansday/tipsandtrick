@@ -1,82 +1,82 @@
 {
-  "generatedAt": "2026-12-02T01:17:53.891477",
-  "totalArticles": 335,
+  "generatedAt": "2026-12-03T06:19:49.527546",
+  "totalArticles": 348,
   "categoryBreakdown": {
-    "General": 331,
+    "General": 344,
     "AI & Tech": 1,
     "EV & Auto": 1,
     "Business & Policy": 2
   },
   "topSources": {
-    "Apartmenttherapy": 137,
+    "Apartmenttherapy": 145,
     "Houzz": 52,
-    "Remodelista": 50,
+    "Remodelista": 51,
     "Witanddelight": 36,
-    "Stylebyemilyhenderson": 17,
-    "Chrislovesjulia": 14,
-    "Jenniferrizzo": 12,
+    "Stylebyemilyhenderson": 18,
+    "Chrislovesjulia": 16,
+    "Jenniferrizzo": 13,
     "Themakerista": 10,
     "Jacquelynclark": 7
   },
   "latestHeadlines": [
     {
-      "id": 335,
-      "title": "Pantone’s 2027 Color of the Year Is a Hue I Haven’t Seen in 5+ Years",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/pantones-2027-color-of-the-year-is-a-hue-i-havent-seen-in-5-years-335.html",
+      "id": 348,
+      "title": "Chalky Finish Painted Custom Ornaments",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/chalky-finish-painted-custom-ornaments-348.html",
       "category": "General"
     },
     {
-      "id": 334,
-      "title": "Tech Report: Instead of Modernizing This 2000s Living Room, the Homeowner Did the Opposite",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/tech-report-instead-of-modernizing-this-2000s-living-room-the-hom-334.html",
+      "id": 347,
+      "title": "Breaking: 2026 Wellness Gift Guide: For the One Working on Their Healthiest Year Yet",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/breaking-2026-wellness-gift-guide-for-the-one-working-on-their-he-347.html",
       "category": "General"
     },
     {
-      "id": 333,
-      "title": "A Guide to Every Pantone Color of the Year Selection (Ever!)",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/a-guide-to-every-pantone-color-of-the-year-selection-ever-333.html",
+      "id": 346,
+      "title": "The Fix for This Bathroom’s Dated Beige Tile Was $20 of Green Contact Paper",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/the-fix-for-this-bathrooms-dated-beige-tile-was-20-of-green-conta-346.html",
       "category": "General"
     },
     {
-      "id": 332,
-      "title": "Why I Start Every December Morning the Same Way",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/why-i-start-every-december-morning-the-same-way-332.html",
+      "id": 345,
+      "title": "5 Pro Tricks to Make Your Laundry Room 100x More Functional",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/5-pro-tricks-to-make-your-laundry-room-100x-more-functional-345.html",
       "category": "General"
     },
     {
-      "id": 331,
-      "title": "Latest Update: I Put 2 of These $30 Storage Finds in My Pantry, and It Transformed the Space",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/latest-update-i-put-2-of-these-30-storage-finds-in-my-pantry-and--331.html",
+      "id": 344,
+      "title": "The Best Cookie Sheets, Tested: We Baked on 9 Pans to Find the Winner",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/the-best-cookie-sheets-tested-we-baked-on-9-pans-to-find-the-winn-344.html",
       "category": "General"
     },
     {
-      "id": 330,
-      "title": "A Renter Mixed Cottagecore, Antiques, and Dopamine Decor in a 1929 Apartment",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/a-renter-mixed-cottagecore-antiques-and-dopamine-decor-in-a-1929--330.html",
+      "id": 343,
+      "title": "A 388-Square-Foot Paris Apartment Has 2 Gorgeous Fireplaces and Gold Mirrors",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/a-388-square-foot-paris-apartment-has-2-gorgeous-fireplaces-and-g-343.html",
       "category": "General"
     },
     {
-      "id": 329,
-      "title": "Get Organized for Holiday Baking (10 photos)",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/get-organized-for-holiday-baking-10-photos-329.html",
+      "id": 342,
+      "title": "Breaking: 29 Gifts So Good You’ll Want to Keep Them for Yourself",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/breaking-29-gifts-so-good-youll-want-to-keep-them-for-yourself-342.html",
       "category": "General"
     },
     {
-      "id": 328,
-      "title": "10 Ways to Use Aqua Splash, Pantone’s 2027 Color of the Year (21 photos)",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/10-ways-to-use-aqua-splash-pantones-2027-color-of-the-year-21-pho-328.html",
+      "id": 341,
+      "title": "Here’s Why the “4-Inch” Rule for Seating Works in Literally Every Room",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/heres-why-the-4-inch-rule-for-seating-works-in-literally-every-ro-341.html",
       "category": "General"
     },
     {
-      "id": 327,
-      "title": "Skip the Boring White Elephant — Try This Icelandic Gift Tradition Instead",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/skip-the-boring-white-elephant-try-this-icelandic-gift-tradition--327.html",
+      "id": 340,
+      "title": "My Kids’ Favorite Holiday Tradition – Our Epic Hot Cocoa Bar",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/my-kids-favorite-holiday-tradition-our-epic-hot-cocoa-bar-340.html",
       "category": "General"
     },
     {
-      "id": 326,
-      "title": "Latest Update: The Tool Gift Guide",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/latest-update-the-tool-gift-guide-326.html",
+      "id": 339,
+      "title": "This Weighted Head Pillow Is So Good, My Husband and I Fight Over It Every Night",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/this-weighted-head-pillow-is-so-good-my-husband-and-i-fight-over--339.html",
       "category": "General"
     }
   ]
