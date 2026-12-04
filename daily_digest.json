@@ -1,82 +1,82 @@
 {
-  "generatedAt": "2026-12-03T06:19:49.527546",
-  "totalArticles": 348,
+  "generatedAt": "2026-12-04T07:32:03.992134",
+  "totalArticles": 363,
   "categoryBreakdown": {
-    "General": 344,
+    "General": 359,
     "AI & Tech": 1,
     "EV & Auto": 1,
     "Business & Policy": 2
   },
   "topSources": {
-    "Apartmenttherapy": 145,
-    "Houzz": 52,
-    "Remodelista": 51,
+    "Apartmenttherapy": 154,
+    "Houzz": 54,
+    "Remodelista": 53,
     "Witanddelight": 36,
-    "Stylebyemilyhenderson": 18,
+    "Stylebyemilyhenderson": 19,
     "Chrislovesjulia": 16,
-    "Jenniferrizzo": 13,
+    "Jenniferrizzo": 14,
     "Themakerista": 10,
     "Jacquelynclark": 7
   },
   "latestHeadlines": [
     {
-      "id": 348,
-      "title": "Chalky Finish Painted Custom Ornaments",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/chalky-finish-painted-custom-ornaments-348.html",
+      "id": 363,
+      "title": "Latest Update: Make Vintage-Inspired Faux Christmas Tree Flower Foil Light Reflectors",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/latest-update-make-vintage-inspired-faux-christmas-tree-flower-fo-363.html",
       "category": "General"
     },
     {
-      "id": 347,
-      "title": "Breaking: 2026 Wellness Gift Guide: For the One Working on Their Healthiest Year Yet",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/breaking-2026-wellness-gift-guide-for-the-one-working-on-their-he-347.html",
+      "id": 362,
+      "title": "This Bathroom’s Tile Wasn’t the Problem — Its “Sad, Dirty Brown” Grout Was",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/this-bathrooms-tile-wasnt-the-problem-its-sad-dirty-brown-grout-w-362.html",
       "category": "General"
     },
     {
-      "id": 346,
-      "title": "The Fix for This Bathroom’s Dated Beige Tile Was $20 of Green Contact Paper",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/the-fix-for-this-bathrooms-dated-beige-tile-was-20-of-green-conta-346.html",
+      "id": 361,
+      "title": "I Put a $5 IKEA Shoe Rack in My Cluttered Fridge, and It’s the Smartest Storage Trick",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/i-put-a-5-ikea-shoe-rack-in-my-cluttered-fridge-and-its-the-smart-361.html",
       "category": "General"
     },
     {
-      "id": 345,
-      "title": "5 Pro Tricks to Make Your Laundry Room 100x More Functional",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/5-pro-tricks-to-make-your-laundry-room-100x-more-functional-345.html",
+      "id": 360,
+      "title": "She Put a Bird Feeder Pole Above a Dining Table, and It Solved a Lighting Glitch",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/she-put-a-bird-feeder-pole-above-a-dining-table-and-it-solved-a-l-360.html",
       "category": "General"
     },
     {
-      "id": 344,
-      "title": "The Best Cookie Sheets, Tested: We Baked on 9 Pans to Find the Winner",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/the-best-cookie-sheets-tested-we-baked-on-9-pans-to-find-the-winn-344.html",
+      "id": 359,
+      "title": "Industry News: Sam’s Club Is Selling a Cozy 11-Foot Blanket for Only $30",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/industry-news-sams-club-is-selling-a-cozy-11-foot-blanket-for-onl-359.html",
       "category": "General"
     },
     {
-      "id": 343,
-      "title": "A 388-Square-Foot Paris Apartment Has 2 Gorgeous Fireplaces and Gold Mirrors",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/a-388-square-foot-paris-apartment-has-2-gorgeous-fireplaces-and-g-343.html",
+      "id": 358,
+      "title": "We Surveyed 133 Designers — Here’s What Homes Will Look Like in 2027",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/we-surveyed-133-designers-heres-what-homes-will-look-like-in-2027-358.html",
       "category": "General"
     },
     {
-      "id": 342,
-      "title": "Breaking: 29 Gifts So Good You’ll Want to Keep Them for Yourself",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/breaking-29-gifts-so-good-youll-want-to-keep-them-for-yourself-342.html",
+      "id": 357,
+      "title": "Industry News: Object of Desire: Handmade “Ornament” Lights from France",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/industry-news-object-of-desire-handmade-ornament-lights-from-fran-357.html",
       "category": "General"
     },
     {
-      "id": 341,
-      "title": "Here’s Why the “4-Inch” Rule for Seating Works in Literally Every Room",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/heres-why-the-4-inch-rule-for-seating-works-in-literally-every-ro-341.html",
+      "id": 356,
+      "title": "Industry News: This Is the Most Realistic Artificial Christmas Tree I’ve Ever Owned — and It’s",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/industry-news-this-is-the-most-realistic-artificial-christmas-tre-356.html",
       "category": "General"
     },
     {
-      "id": 340,
-      "title": "My Kids’ Favorite Holiday Tradition – Our Epic Hot Cocoa Bar",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/my-kids-favorite-holiday-tradition-our-epic-hot-cocoa-bar-340.html",
+      "id": 355,
+      "title": "12 Custom Storage Solutions for a Clutter-Free Bathroom (13 photos)",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/12-custom-storage-solutions-for-a-clutter-free-bathroom-13-photos-355.html",
       "category": "General"
     },
     {
-      "id": 339,
-      "title": "This Weighted Head Pillow Is So Good, My Husband and I Fight Over It Every Night",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/this-weighted-head-pillow-is-so-good-my-husband-and-i-fight-over--339.html",
+      "id": 354,
+      "title": "Kitchen of the Week: The Scullery Beneath Where the King Went to Tea",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/kitchen-of-the-week-the-scullery-beneath-where-the-king-went-to-t-354.html",
       "category": "General"
     }
   ]
