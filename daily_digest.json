@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-04T20:21:18.834741",
-  "totalArticles": 376,
+  "generatedAt": "2026-12-05T06:09:40.459210",
+  "totalArticles": 378,
   "categoryBreakdown": {
-    "General": 372,
+    "General": 374,
     "AI & Tech": 1,
     "EV & Auto": 1,
     "Business & Policy": 2
   },
   "topSources": {
-    "Apartmenttherapy": 164,
+    "Apartmenttherapy": 166,
     "Houzz": 55,
     "Remodelista": 54,
     "Witanddelight": 36,
@@ -19,6 +19,18 @@
     "Jacquelynclark": 7
   },
   "latestHeadlines": [
+    {
+      "id": 378,
+      "title": "The Prettiest Throw Pillows You’ll See All Year Are Made by a Viral Puzzle Brand",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/the-prettiest-throw-pillows-youll-see-all-year-are-made-by-a-vira-378.html",
+      "category": "General"
+    },
+    {
+      "id": 377,
+      "title": "So Many People Told Her to Get Rid of the Conversation Pit — a DIY Project Revamped It",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/so-many-people-told-her-to-get-rid-of-the-conversation-pit-a-diy--377.html",
+      "category": "General"
+    },
     {
       "id": 376,
       "title": "3 IKEA Pieces Made This Dysfunctional Laundry Room Feel Much More Spacious",
@@ -65,18 +77,6 @@
       "id": 369,
       "title": "My Aunt Swears by This Storage Item to Protect Keepsakes (She’s Our Family Historian)",
       "url": "https://railfansday.github.io/tipsandtrick/artikel/my-aunt-swears-by-this-storage-item-to-protect-keepsakes-shes-our-369.html",
-      "category": "General"
-    },
-    {
-      "id": 368,
-      "title": "She Ditched Holiday Tinsel for This $15 Reusable Alternative",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/she-ditched-holiday-tinsel-for-this-15-reusable-alternative-368.html",
-      "category": "General"
-    },
-    {
-      "id": 367,
-      "title": "Industry News: This Weighted Blanket Is the Coziest I’ve Ever Tried (and It’s on Sale!)",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/industry-news-this-weighted-blanket-is-the-coziest-ive-ever-tried-367.html",
       "category": "General"
     }
   ]
