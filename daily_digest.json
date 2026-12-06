@@ -1,24 +1,72 @@
 {
-  "generatedAt": "2026-12-06T05:55:51.738999",
-  "totalArticles": 390,
+  "generatedAt": "2026-12-06T15:20:34.676084",
+  "totalArticles": 398,
   "categoryBreakdown": {
-    "General": 386,
+    "General": 394,
     "AI & Tech": 1,
     "EV & Auto": 1,
     "Business & Policy": 2
   },
   "topSources": {
-    "Apartmenttherapy": 174,
-    "Houzz": 57,
-    "Remodelista": 55,
+    "Apartmenttherapy": 177,
+    "Houzz": 60,
+    "Remodelista": 56,
     "Witanddelight": 36,
-    "Stylebyemilyhenderson": 21,
+    "Stylebyemilyhenderson": 22,
     "Chrislovesjulia": 16,
     "Jenniferrizzo": 14,
     "Themakerista": 10,
     "Jacquelynclark": 7
   },
   "latestHeadlines": [
+    {
+      "id": 398,
+      "title": "Tech Report: This Unfinished Attic Was Once a Rock Climbing Zone — Now It’s a Dreamy Bedroom",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/tech-report-this-unfinished-attic-was-once-a-rock-climbing-zone-n-398.html",
+      "category": "General"
+    },
+    {
+      "id": 397,
+      "title": "How to Care for Your Christmas Tree (6 photos)",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/how-to-care-for-your-christmas-tree-6-photos-397.html",
+      "category": "General"
+    },
+    {
+      "id": 396,
+      "title": "She Uses This Fridge Storage Trick, and I Wish I Knew It Sooner",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/she-uses-this-fridge-storage-trick-and-i-wish-i-knew-it-sooner-396.html",
+      "category": "General"
+    },
+    {
+      "id": 395,
+      "title": "Inviting Meadow Staircase Opens Up a Steeply Sloped Backyard (13 photos)",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/inviting-meadow-staircase-opens-up-a-steeply-sloped-backyard-13-p-395.html",
+      "category": "General"
+    },
+    {
+      "id": 394,
+      "title": "Breaking: The Link Up: Em’s New (Pretty) Travel Accessories, The Rotating Curling Iron Jess’ Gen Alpha Cousin Convinced Her To Get, And A Heavily Researched Winter Coat",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/breaking-the-link-up-ems-new-pretty-travel-accessories-the-rotati-394.html",
+      "category": "General"
+    },
+    {
+      "id": 393,
+      "title": "The Top 5 New Houzz Tours of 2026 (5 photos)",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/the-top-5-new-houzz-tours-of-2026-5-photos-393.html",
+      "category": "General"
+    },
+    {
+      "id": 392,
+      "title": "Breaking: The 2027 Flower of the Year Is So Elegant and Timeless",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/breaking-the-2027-flower-of-the-year-is-so-elegant-and-timeless-392.html",
+      "category": "General"
+    },
+    {
+      "id": 391,
+      "title": "In Praise of Gathering: A Creative’s Candlelit Dinner in Maine",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/in-praise-of-gathering-a-creatives-candlelit-dinner-in-maine-391.html",
+      "category": "General"
+    },
     {
       "id": 390,
       "title": "Over 50+ Designers Agreed: This Cozy Hue Will Sweep Trends in 2027",
@@ -29,54 +77,6 @@
       "id": 389,
       "title": "She Had No Entryway Storage — 3 IKEA Items Fixed That",
       "url": "https://railfansday.github.io/tipsandtrick/artikel/she-had-no-entryway-storage-3-ikea-items-fixed-that-389.html",
-      "category": "General"
-    },
-    {
-      "id": 388,
-      "title": "Industry News: Meghan Markle’s Holiday Garland Will Convince You That Less Is More",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/industry-news-meghan-markles-holiday-garland-will-convince-you-th-388.html",
-      "category": "General"
-    },
-    {
-      "id": 387,
-      "title": "Latest Update: I Put a Garden Trellis in My Bathroom, and It’s the Most Clever Storage Hack",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/latest-update-i-put-a-garden-trellis-in-my-bathroom-and-its-the-m-387.html",
-      "category": "General"
-    },
-    {
-      "id": 386,
-      "title": "She Used Curtains in Her Kitchen (But Not on the Windows!)",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/she-used-curtains-in-her-kitchen-but-not-on-the-windows-386.html",
-      "category": "General"
-    },
-    {
-      "id": 385,
-      "title": "This “Perfect” Shoe Rack Solves One of My Biggest Problems (I'm Buying Two!)",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/this-perfect-shoe-rack-solves-one-of-my-biggest-problems-im-buyin-385.html",
-      "category": "General"
-    },
-    {
-      "id": 384,
-      "title": "10 Easy Winter Container Ideas for Holiday Curb Appeal (11 photos)",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/10-easy-winter-container-ideas-for-holiday-curb-appeal-11-photos-384.html",
-      "category": "General"
-    },
-    {
-      "id": 383,
-      "title": "Tech Report: Handmade DIY Gift Ideas That Won’t Make You Lose Your Mind",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/tech-report-handmade-diy-gift-ideas-that-wont-make-you-lose-your--383.html",
-      "category": "General"
-    },
-    {
-      "id": 382,
-      "title": "Latest Update: These $10 Stylish Storage Boxes Are a Lifesaver in My Small Apartment",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/latest-update-these-10-stylish-storage-boxes-are-a-lifesaver-in-m-382.html",
-      "category": "General"
-    },
-    {
-      "id": 381,
-      "title": "Current Obsessions: Olden Days",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/current-obsessions-olden-days-381.html",
       "category": "General"
     }
   ]
