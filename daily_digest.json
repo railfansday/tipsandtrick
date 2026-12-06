@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-05T19:54:34.468199",
-  "totalArticles": 388,
+  "generatedAt": "2026-12-06T05:55:51.738999",
+  "totalArticles": 390,
   "categoryBreakdown": {
-    "General": 384,
+    "General": 386,
     "AI & Tech": 1,
     "EV & Auto": 1,
     "Business & Policy": 2
   },
   "topSources": {
-    "Apartmenttherapy": 172,
+    "Apartmenttherapy": 174,
     "Houzz": 57,
     "Remodelista": 55,
     "Witanddelight": 36,
@@ -19,6 +19,18 @@
     "Jacquelynclark": 7
   },
   "latestHeadlines": [
+    {
+      "id": 390,
+      "title": "Over 50+ Designers Agreed: This Cozy Hue Will Sweep Trends in 2027",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/over-50-designers-agreed-this-cozy-hue-will-sweep-trends-in-2027-390.html",
+      "category": "General"
+    },
+    {
+      "id": 389,
+      "title": "She Had No Entryway Storage — 3 IKEA Items Fixed That",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/she-had-no-entryway-storage-3-ikea-items-fixed-that-389.html",
+      "category": "General"
+    },
     {
       "id": 388,
       "title": "Industry News: Meghan Markle’s Holiday Garland Will Convince You That Less Is More",
@@ -65,18 +77,6 @@
       "id": 381,
       "title": "Current Obsessions: Olden Days",
       "url": "https://railfansday.github.io/tipsandtrick/artikel/current-obsessions-olden-days-381.html",
-      "category": "General"
-    },
-    {
-      "id": 380,
-      "title": "The 10 Most Popular Latest Mudrooms and Entryways of 2026 (10 photos)",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/the-10-most-popular-latest-mudrooms-and-entryways-of-2026-10-phot-380.html",
-      "category": "General"
-    },
-    {
-      "id": 379,
-      "title": "The Newest IKEA Storage Find Looks So Expensive",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/the-newest-ikea-storage-find-looks-so-expensive-379.html",
       "category": "General"
     }
   ]
