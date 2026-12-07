@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-06T15:20:34.676084",
-  "totalArticles": 398,
+  "generatedAt": "2026-12-07T00:13:39.975195",
+  "totalArticles": 402,
   "categoryBreakdown": {
-    "General": 394,
+    "General": 398,
     "AI & Tech": 1,
     "EV & Auto": 1,
     "Business & Policy": 2
   },
   "topSources": {
-    "Apartmenttherapy": 177,
+    "Apartmenttherapy": 181,
     "Houzz": 60,
     "Remodelista": 56,
     "Witanddelight": 36,
@@ -19,6 +19,30 @@
     "Jacquelynclark": 7
   },
   "latestHeadlines": [
+    {
+      "id": 402,
+      "title": "This Controversial Feature Turned a Boring Beige Guest Room into a Glam Retreat",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/this-controversial-feature-turned-a-boring-beige-guest-room-into--402.html",
+      "category": "General"
+    },
+    {
+      "id": 401,
+      "title": "My Dog Tested and Approved These 13 Holiday Gifts — and Every Single One Looks Great in My Apartment",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/my-dog-tested-and-approved-these-13-holiday-gifts-and-every-singl-401.html",
+      "category": "General"
+    },
+    {
+      "id": 400,
+      "title": "I Ditched My Air Mattress After Sleeping on Cozey’s Upcoming Sofa Bed",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/i-ditched-my-air-mattress-after-sleeping-on-cozeys-upcoming-sofa--400.html",
+      "category": "General"
+    },
+    {
+      "id": 399,
+      "title": "Industry News: A Designer Was Surprised When Homeowners Agreed to This “Daring” Cabinet Color",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/industry-news-a-designer-was-surprised-when-homeowners-agreed-to--399.html",
+      "category": "General"
+    },
     {
       "id": 398,
       "title": "Tech Report: This Unfinished Attic Was Once a Rock Climbing Zone — Now It’s a Dreamy Bedroom",
@@ -53,30 +77,6 @@
       "id": 393,
       "title": "The Top 5 New Houzz Tours of 2026 (5 photos)",
       "url": "https://railfansday.github.io/tipsandtrick/artikel/the-top-5-new-houzz-tours-of-2026-5-photos-393.html",
-      "category": "General"
-    },
-    {
-      "id": 392,
-      "title": "Breaking: The 2027 Flower of the Year Is So Elegant and Timeless",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/breaking-the-2027-flower-of-the-year-is-so-elegant-and-timeless-392.html",
-      "category": "General"
-    },
-    {
-      "id": 391,
-      "title": "In Praise of Gathering: A Creative’s Candlelit Dinner in Maine",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/in-praise-of-gathering-a-creatives-candlelit-dinner-in-maine-391.html",
-      "category": "General"
-    },
-    {
-      "id": 390,
-      "title": "Over 50+ Designers Agreed: This Cozy Hue Will Sweep Trends in 2027",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/over-50-designers-agreed-this-cozy-hue-will-sweep-trends-in-2027-390.html",
-      "category": "General"
-    },
-    {
-      "id": 389,
-      "title": "She Had No Entryway Storage — 3 IKEA Items Fixed That",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/she-had-no-entryway-storage-3-ikea-items-fixed-that-389.html",
       "category": "General"
     }
   ]
