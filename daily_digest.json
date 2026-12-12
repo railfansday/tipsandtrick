@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-11T08:55:23.945952",
-  "totalArticles": 472,
+  "generatedAt": "2026-12-12T05:10:32.036527",
+  "totalArticles": 489,
   "categoryBreakdown": {
-    "General": 467,
+    "General": 484,
     "Business & Policy": 3,
     "AI & Tech": 1,
     "EV & Auto": 1
   },
   "topSources": {
-    "Apartmenttherapy": 231,
-    "Houzz": 67,
-    "Remodelista": 62,
+    "Apartmenttherapy": 244,
+    "Houzz": 68,
+    "Remodelista": 64,
     "Witanddelight": 36,
-    "Stylebyemilyhenderson": 26,
+    "Stylebyemilyhenderson": 27,
     "Chrislovesjulia": 19,
     "Jenniferrizzo": 14,
     "Themakerista": 10,
@@ -20,63 +20,63 @@
   },
   "latestHeadlines": [
     {
-      "id": 472,
-      "title": "Breaking: New Year, New Goals: Make 2027 the Year You Start Planning for Homeownership",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/breaking-new-year-new-goals-make-2027-the-year-you-start-planning-472.html",
+      "id": 489,
+      "title": "Latest Update: A Family of 5’s Laundry Room Wasn’t Functional Until They Added DIY Custom Cabinets",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/latest-update-a-family-of-5s-laundry-room-wasnt-functional-until--489.html",
       "category": "General"
     },
     {
-      "id": 471,
-      "title": "How to Save for the True Upfront Costs of Buying a Home",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/how-to-save-for-the-true-upfront-costs-of-buying-a-home-471.html",
+      "id": 488,
+      "title": "These 3-Foot Holiday Bows Are Actually So Easy to Copy (You Can Reuse Fabric!)",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/these-3-foot-holiday-bows-are-actually-so-easy-to-copy-you-can-re-488.html",
       "category": "General"
     },
     {
-      "id": 470,
-      "title": "11 Things That Happen Between “I’m Ready to Buy a Home” and “Happy Closing Day”",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/11-things-that-happen-between-im-ready-to-buy-a-home-and-happy-cl-470.html",
+      "id": 487,
+      "title": "I Finally Discovered How to Get My Kitchen to Smell Good Fast",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/i-finally-discovered-how-to-get-my-kitchen-to-smell-good-fast-487.html",
       "category": "General"
     },
     {
-      "id": 469,
-      "title": "A DIY Renovation Turned an “Uninspired” Bathroom Into an Absolute Retreat",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/a-diy-renovation-turned-an-uninspired-bathroom-into-an-absolute-r-469.html",
+      "id": 486,
+      "title": "My “Future You” Gifting Rule Transformed How I Shop for Presents",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/my-future-you-gifting-rule-transformed-how-i-shop-for-presents-486.html",
       "category": "General"
     },
     {
-      "id": 468,
-      "title": "My Friend Put a Standing Cabinet in Her Small Bathroom (It’s Smart Storage!)",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/my-friend-put-a-standing-cabinet-in-her-small-bathroom-its-smart--468.html",
+      "id": 485,
+      "title": "The 50 Best Gifts Under $50 for Every Kind of Person (Starting at $8!)",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/the-50-best-gifts-under-50-for-every-kind-of-person-starting-at-8-485.html",
       "category": "General"
     },
     {
-      "id": 467,
-      "title": "I Finally Stopped Using Liquid Laundry Detergent, Thanks to This Plastic-Free Find",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/i-finally-stopped-using-liquid-laundry-detergent-thanks-to-this-p-467.html",
+      "id": 484,
+      "title": "We Tested (and Rated!) Every Bed Frame at Avocado",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/we-tested-and-rated-every-bed-frame-at-avocado-484.html",
       "category": "General"
     },
     {
-      "id": 466,
-      "title": "This NYC Renter Found a Genius Way to Hang Curtains on His Odd Windows",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/this-nyc-renter-found-a-genius-way-to-hang-curtains-on-his-odd-wi-466.html",
+      "id": 483,
+      "title": "Tech Report: With Only $500, a Designer Turned 100 Square Feet into a Jewel Box (See How!)",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/tech-report-with-only-500-a-designer-turned-100-square-feet-into--483.html",
       "category": "General"
     },
     {
-      "id": 465,
-      "title": "Tech Report: I Tried the Chaos Method — and It Worked Even Better than I Expected",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/tech-report-i-tried-the-chaos-method-and-it-worked-even-better-th-465.html",
+      "id": 482,
+      "title": "30 Self-Care Gifts for Someone Who’s Had a Rough Year",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/30-self-care-gifts-for-someone-whos-had-a-rough-year-482.html",
       "category": "General"
     },
     {
-      "id": 464,
-      "title": "Breaking: This Buzzy Bathroom Trend Isn’t Just Accessible (It’s Also Stunning!)",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/breaking-this-buzzy-bathroom-trend-isnt-just-accessible-its-also--464.html",
+      "id": 481,
+      "title": "The 9 Best Queen-Sized Mattresses You Can Buy for Under $2,000",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/the-9-best-queen-sized-mattresses-you-can-buy-for-under-2000-481.html",
       "category": "General"
     },
     {
-      "id": 463,
-      "title": "This Sleek Air Purifier Gave Me So Much Peace of Mind After Having a Baby",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/this-sleek-air-purifier-gave-me-so-much-peace-of-mind-after-havin-463.html",
+      "id": 480,
+      "title": "The Best Family Christmas Movies For Tweens And Teens (Speaking From Personal Experience:))",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/the-best-family-christmas-movies-for-tweens-and-teens-speaking-fr-480.html",
       "category": "General"
     }
   ]
