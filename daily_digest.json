@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-13T11:48:42.695778",
-  "totalArticles": 505,
+  "generatedAt": "2026-12-14T03:19:35.791291",
+  "totalArticles": 513,
   "categoryBreakdown": {
-    "General": 500,
+    "General": 508,
     "Business & Policy": 3,
     "AI & Tech": 1,
     "EV & Auto": 1
   },
   "topSources": {
-    "Apartmenttherapy": 253,
-    "Houzz": 71,
+    "Apartmenttherapy": 260,
+    "Houzz": 72,
     "Remodelista": 66,
     "Witanddelight": 36,
     "Stylebyemilyhenderson": 29,
@@ -20,6 +20,54 @@
   },
   "latestHeadlines": [
     {
+      "id": 513,
+      "title": "Industry News: T.J. Maxx’s Gigantic 100-Ounce Candle Is Just $59",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/industry-news-tj-maxxs-gigantic-100-ounce-candle-is-just-59-513.html",
+      "category": "General"
+    },
+    {
+      "id": 512,
+      "title": "A “Cold and Dated” Pre-War Rental Bathroom Got a Rich Green Makeover for $125",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/a-cold-and-dated-pre-war-rental-bathroom-got-a-rich-green-makeove-512.html",
+      "category": "General"
+    },
+    {
+      "id": 511,
+      "title": "His 6 Tips Transformed My Overstuffed Cabinet, and Now I Have Room to Spare",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/his-6-tips-transformed-my-overstuffed-cabinet-and-now-i-have-room-511.html",
+      "category": "General"
+    },
+    {
+      "id": 510,
+      "title": "We Asked 8 Pro Travelers What They Never Pack in Their Carry-On",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/we-asked-8-pro-travelers-what-they-never-pack-in-their-carry-on-510.html",
+      "category": "General"
+    },
+    {
+      "id": 509,
+      "title": "She Bought a $150 Thrift Store Dresser and Found a Wild Hidden Feature",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/she-bought-a-150-thrift-store-dresser-and-found-a-wild-hidden-fea-509.html",
+      "category": "General"
+    },
+    {
+      "id": 508,
+      "title": "This Charming Lake Cottage Is a Real-Life Dollhouse — And You Can Stay There",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/this-charming-lake-cottage-is-a-real-life-dollhouse-and-you-can-s-508.html",
+      "category": "General"
+    },
+    {
+      "id": 507,
+      "title": "Industry News: The 10 Most Popular Upcoming Outdoor Living Spaces of 2026 (10 photos)",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/industry-news-the-10-most-popular-upcoming-outdoor-living-spaces--507.html",
+      "category": "General"
+    },
+    {
+      "id": 506,
+      "title": "Bold Green Paint Made This Tiny 30-Square-Foot Bathroom Feel Surprisingly Serene",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/bold-green-paint-made-this-tiny-30-square-foot-bathroom-feel-surp-506.html",
+      "category": "General"
+    },
+    {
       "id": 505,
       "title": "Quick Takes With: Lauren Snyder",
       "url": "https://railfansday.github.io/tipsandtrick/artikel/quick-takes-with-lauren-snyder-505.html",
@@ -29,54 +77,6 @@
       "id": 504,
       "title": "The Link Up: Em’s Favorite Book Of The Year, Gretch’s Hanger Hack, And Our Favorite Jeans Are ON SALE",
       "url": "https://railfansday.github.io/tipsandtrick/artikel/the-link-up-ems-favorite-book-of-the-year-gretchs-hanger-hack-and-504.html",
-      "category": "General"
-    },
-    {
-      "id": 503,
-      "title": "Breaking: 1909 Cottage Gets a Family-Friendly Upgrade While Keeping Its Soul (20 photos)",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/breaking-1909-cottage-gets-a-family-friendly-upgrade-while-keepin-503.html",
-      "category": "General"
-    },
-    {
-      "id": 502,
-      "title": "I Spotted This Room-Dividing Trick in a Hotel, and It’s So Clever",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/i-spotted-this-room-dividing-trick-in-a-hotel-and-its-so-clever-502.html",
-      "category": "General"
-    },
-    {
-      "id": 501,
-      "title": "Martha Stewart’s Go-To Gift Is This $49 Kitchen Decor I Swear By",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/martha-stewarts-go-to-gift-is-this-49-kitchen-decor-i-swear-by-501.html",
-      "category": "General"
-    },
-    {
-      "id": 500,
-      "title": "7 Things No One Needs in Retirement, According to Real Retirees",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/7-things-no-one-needs-in-retirement-according-to-real-retirees-500.html",
-      "category": "General"
-    },
-    {
-      "id": 499,
-      "title": "I Started Keeping a “Reverse Gift List,” and I’ll Never Go Back",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/i-started-keeping-a-reverse-gift-list-and-ill-never-go-back-499.html",
-      "category": "General"
-    },
-    {
-      "id": 498,
-      "title": "This Viral Costco Couch Goes From Sofa to Guest Bed In Seconds",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/this-viral-costco-couch-goes-from-sofa-to-guest-bed-in-seconds-498.html",
-      "category": "General"
-    },
-    {
-      "id": 497,
-      "title": "The Citrus Tree Plant Experts Say Everyone Will Love in 2027",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/the-citrus-tree-plant-experts-say-everyone-will-love-in-2027-497.html",
-      "category": "General"
-    },
-    {
-      "id": 496,
-      "title": "I Stockpile This Candle for Last-Minute Holiday Gifts (It’s the Ultimate Gifting Hack!)",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/i-stockpile-this-candle-for-last-minute-holiday-gifts-its-the-ult-496.html",
       "category": "General"
     }
   ]
