@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-16T16:43:29.350057",
-  "totalArticles": 557,
+  "generatedAt": "2026-12-16T23:46:54.856879",
+  "totalArticles": 563,
   "categoryBreakdown": {
-    "General": 552,
+    "General": 558,
     "Business & Policy": 3,
     "AI & Tech": 1,
     "EV & Auto": 1
   },
   "topSources": {
-    "Apartmenttherapy": 291,
+    "Apartmenttherapy": 296,
     "Houzz": 78,
-    "Remodelista": 70,
+    "Remodelista": 71,
     "Witanddelight": 36,
     "Stylebyemilyhenderson": 32,
     "Chrislovesjulia": 19,
@@ -19,6 +19,42 @@
     "Jacquelynclark": 7
   },
   "latestHeadlines": [
+    {
+      "id": 563,
+      "title": "A Romantic Rental Beautifully Blends European Style and Filipino Heritage",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/a-romantic-rental-beautifully-blends-european-style-and-filipino--563.html",
+      "category": "General"
+    },
+    {
+      "id": 562,
+      "title": "This $19 IKEA Doormat Is Way Too Pretty to Leave by the Front Door",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/this-19-ikea-doormat-is-way-too-pretty-to-leave-by-the-front-door-562.html",
+      "category": "General"
+    },
+    {
+      "id": 561,
+      "title": "These Permanent Outdoor Lights Are Practically Invisible by Day — and Absolutely",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/these-permanent-outdoor-lights-are-practically-invisible-by-day-a-561.html",
+      "category": "General"
+    },
+    {
+      "id": 560,
+      "title": "Meanwhile on Gardenista: Gifts for the Garden Appreciator Who Would Rather Be Indoors",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/meanwhile-on-gardenista-gifts-for-the-garden-appreciator-who-woul-560.html",
+      "category": "General"
+    },
+    {
+      "id": 559,
+      "title": "I’m Shocked This IKEA Table Lamp Isn’t Viral Yet — It Looks Like a Vintage ’70s Heirloom",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/im-shocked-this-ikea-table-lamp-isnt-viral-yet-it-looks-like-a-vi-559.html",
+      "category": "General"
+    },
+    {
+      "id": 558,
+      "title": "Sam’s Club Plus Members Can Now Get Walmart+ Completely Free — Here’s How",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/sams-club-plus-members-can-now-get-walmart-completely-free-heres--558.html",
+      "category": "General"
+    },
     {
       "id": 557,
       "title": "The “Stained and Crunchy” Carpet Was the First Upgrade in This Bedroom Makeover",
@@ -41,42 +77,6 @@
       "id": 554,
       "title": "She Transformed a “Chaotic” Living Room into a Functional Space",
       "url": "https://railfansday.github.io/tipsandtrick/artikel/she-transformed-a-chaotic-living-room-into-a-functional-space-554.html",
-      "category": "General"
-    },
-    {
-      "id": 553,
-      "title": "Latest Update: My Friends and I Hosted a No-Buy Secret Santa, and Now We’ll Never Go Back",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/latest-update-my-friends-and-i-hosted-a-no-buy-secret-santa-and-n-553.html",
-      "category": "General"
-    },
-    {
-      "id": 552,
-      "title": "10 Easy Pieces: Wingback Chairs",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/10-easy-pieces-wingback-chairs-552.html",
-      "category": "General"
-    },
-    {
-      "id": 551,
-      "title": "This Under-$30 Gift Is the Practical Present Everyone Actually Needs (And It Arrives Before Christmas!)",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/this-under-30-gift-is-the-practical-present-everyone-actually-nee-551.html",
-      "category": "General"
-    },
-    {
-      "id": 550,
-      "title": "10 Bathroom Vanity Features Pros Always Recommend (24 photos)",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/10-bathroom-vanity-features-pros-always-recommend-24-photos-550.html",
-      "category": "General"
-    },
-    {
-      "id": 549,
-      "title": "Industry News: Score Up to 40% Off Smart Security Cameras During This Holiday Sale — Including a Genius No-Drill Pick for Renters",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/industry-news-score-up-to-40-off-smart-security-cameras-during-th-549.html",
-      "category": "General"
-    },
-    {
-      "id": 548,
-      "title": "I’m Putting a Table in My Shower for Storage",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/im-putting-a-table-in-my-shower-for-storage-548.html",
       "category": "General"
     }
   ]
