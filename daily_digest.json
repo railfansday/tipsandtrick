@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-16T23:46:54.856879",
-  "totalArticles": 563,
+  "generatedAt": "2026-12-17T04:45:50.920001",
+  "totalArticles": 564,
   "categoryBreakdown": {
-    "General": 558,
+    "General": 559,
     "Business & Policy": 3,
     "AI & Tech": 1,
     "EV & Auto": 1
   },
   "topSources": {
-    "Apartmenttherapy": 296,
+    "Apartmenttherapy": 297,
     "Houzz": 78,
     "Remodelista": 71,
     "Witanddelight": 36,
@@ -19,6 +19,12 @@
     "Jacquelynclark": 7
   },
   "latestHeadlines": [
+    {
+      "id": 564,
+      "title": "A “Very Sad Beige” Dining Room Got an “Otherworldly” Color-Drenched Makeover",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/a-very-sad-beige-dining-room-got-an-otherworldly-color-drenched-m-564.html",
+      "category": "General"
+    },
     {
       "id": 563,
       "title": "A Romantic Rental Beautifully Blends European Style and Filipino Heritage",
@@ -71,12 +77,6 @@
       "id": 555,
       "title": "The Case For The Winter Hot Tub Movie Night (In Our Soake Pool)",
       "url": "https://railfansday.github.io/tipsandtrick/artikel/the-case-for-the-winter-hot-tub-movie-night-in-our-soake-pool-555.html",
-      "category": "General"
-    },
-    {
-      "id": 554,
-      "title": "She Transformed a “Chaotic” Living Room into a Functional Space",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/she-transformed-a-chaotic-living-room-into-a-functional-space-554.html",
       "category": "General"
     }
   ]
