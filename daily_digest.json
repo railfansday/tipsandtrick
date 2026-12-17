@@ -1,24 +1,42 @@
 {
-  "generatedAt": "2026-12-17T04:45:50.920001",
-  "totalArticles": 564,
+  "generatedAt": "2026-12-17T13:00:40.037232",
+  "totalArticles": 567,
   "categoryBreakdown": {
-    "General": 559,
+    "General": 562,
     "Business & Policy": 3,
     "AI & Tech": 1,
     "EV & Auto": 1
   },
   "topSources": {
     "Apartmenttherapy": 297,
-    "Houzz": 78,
-    "Remodelista": 71,
+    "Houzz": 79,
+    "Remodelista": 72,
     "Witanddelight": 36,
-    "Stylebyemilyhenderson": 32,
+    "Stylebyemilyhenderson": 33,
     "Chrislovesjulia": 19,
     "Jenniferrizzo": 14,
     "Themakerista": 10,
     "Jacquelynclark": 7
   },
   "latestHeadlines": [
+    {
+      "id": 567,
+      "title": "Kitchen of the Week: A Harmonious New Kitchen for a 1970s A-Frame",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/kitchen-of-the-week-a-harmonious-new-kitchen-for-a-1970s-a-frame-567.html",
+      "category": "General"
+    },
+    {
+      "id": 566,
+      "title": "Breaking: The Guest Cottage “Front Room” Update",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/breaking-the-guest-cottage-front-room-update-566.html",
+      "category": "General"
+    },
+    {
+      "id": 565,
+      "title": "Old-World Style Meets Glamour in a Kitchen Renovation (11 photos)",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/old-world-style-meets-glamour-in-a-kitchen-renovation-11-photos-565.html",
+      "category": "General"
+    },
     {
       "id": 564,
       "title": "A “Very Sad Beige” Dining Room Got an “Otherworldly” Color-Drenched Makeover",
@@ -59,24 +77,6 @@
       "id": 558,
       "title": "Sam’s Club Plus Members Can Now Get Walmart+ Completely Free — Here’s How",
       "url": "https://railfansday.github.io/tipsandtrick/artikel/sams-club-plus-members-can-now-get-walmart-completely-free-heres--558.html",
-      "category": "General"
-    },
-    {
-      "id": 557,
-      "title": "The “Stained and Crunchy” Carpet Was the First Upgrade in This Bedroom Makeover",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/the-stained-and-crunchy-carpet-was-the-first-upgrade-in-this-bedr-557.html",
-      "category": "General"
-    },
-    {
-      "id": 556,
-      "title": "Forget Flowers — Dishwasher Pods Are the Ultimate Practical Host Gift",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/forget-flowers-dishwasher-pods-are-the-ultimate-practical-host-gi-556.html",
-      "category": "General"
-    },
-    {
-      "id": 555,
-      "title": "The Case For The Winter Hot Tub Movie Night (In Our Soake Pool)",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/the-case-for-the-winter-hot-tub-movie-night-in-our-soake-pool-555.html",
       "category": "General"
     }
   ]
