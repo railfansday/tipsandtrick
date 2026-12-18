@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-17T22:13:15.846476",
-  "totalArticles": 575,
+  "generatedAt": "2026-12-18T04:01:06.614015",
+  "totalArticles": 576,
   "categoryBreakdown": {
-    "General": 570,
+    "General": 571,
     "Business & Policy": 3,
     "AI & Tech": 1,
     "EV & Auto": 1
   },
   "topSources": {
-    "Apartmenttherapy": 304,
+    "Apartmenttherapy": 305,
     "Houzz": 79,
     "Remodelista": 73,
     "Witanddelight": 36,
@@ -19,6 +19,12 @@
     "Jacquelynclark": 7
   },
   "latestHeadlines": [
+    {
+      "id": 576,
+      "title": "A $70 Makeover Made This Unconventional Laundry Area Feel Chic and Organized",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/a-70-makeover-made-this-unconventional-laundry-area-feel-chic-and-576.html",
+      "category": "General"
+    },
     {
       "id": 575,
       "title": "He Tested Several Green Paints for the Kitchen Cabinets Before Deciding",
@@ -71,12 +77,6 @@
       "id": 567,
       "title": "Kitchen of the Week: A Harmonious New Kitchen for a 1970s A-Frame",
       "url": "https://railfansday.github.io/tipsandtrick/artikel/kitchen-of-the-week-a-harmonious-new-kitchen-for-a-1970s-a-frame-567.html",
-      "category": "General"
-    },
-    {
-      "id": 566,
-      "title": "Breaking: The Guest Cottage “Front Room” Update",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/breaking-the-guest-cottage-front-room-update-566.html",
       "category": "General"
     }
   ]
