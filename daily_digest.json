@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-18T04:01:06.614015",
-  "totalArticles": 576,
+  "generatedAt": "2026-12-18T12:03:08.744964",
+  "totalArticles": 578,
   "categoryBreakdown": {
-    "General": 571,
+    "General": 573,
     "Business & Policy": 3,
     "AI & Tech": 1,
     "EV & Auto": 1
@@ -10,15 +10,27 @@
   "topSources": {
     "Apartmenttherapy": 305,
     "Houzz": 79,
-    "Remodelista": 73,
+    "Remodelista": 74,
     "Witanddelight": 36,
-    "Stylebyemilyhenderson": 33,
+    "Stylebyemilyhenderson": 34,
     "Chrislovesjulia": 19,
     "Jenniferrizzo": 14,
     "Themakerista": 10,
     "Jacquelynclark": 7
   },
   "latestHeadlines": [
+    {
+      "id": 578,
+      "title": "4 DIY Home Projects To Try (We’ve Done All Of Them And Highly Recommend!)",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/4-diy-home-projects-to-try-weve-done-all-of-them-and-highly-recom-578.html",
+      "category": "General"
+    },
+    {
+      "id": 577,
+      "title": "Personal, Not Polished: A Designer’s 1800s Cape in Maine (Ready for a Party)",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/personal-not-polished-a-designers-1800s-cape-in-maine-ready-for-a-577.html",
+      "category": "General"
+    },
     {
       "id": 576,
       "title": "A $70 Makeover Made This Unconventional Laundry Area Feel Chic and Organized",
@@ -65,18 +77,6 @@
       "id": 569,
       "title": "Designers Agree: These Once “Timeless” Trends Will Feel Dated in 2027",
       "url": "https://railfansday.github.io/tipsandtrick/artikel/designers-agree-these-once-timeless-trends-will-feel-dated-in-202-569.html",
-      "category": "General"
-    },
-    {
-      "id": 568,
-      "title": "These Clever Food Storage Containers Fold Flat — And Save Me So Much Cabinet Space",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/these-clever-food-storage-containers-fold-flat-and-save-me-so-muc-568.html",
-      "category": "General"
-    },
-    {
-      "id": 567,
-      "title": "Kitchen of the Week: A Harmonious New Kitchen for a 1970s A-Frame",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/kitchen-of-the-week-a-harmonious-new-kitchen-for-a-1970s-a-frame-567.html",
       "category": "General"
     }
   ]
