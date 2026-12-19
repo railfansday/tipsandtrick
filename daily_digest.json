@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-19T11:31:41.380321",
-  "totalArticles": 595,
+  "generatedAt": "2026-12-19T16:57:02.973053",
+  "totalArticles": 603,
   "categoryBreakdown": {
-    "General": 590,
+    "General": 598,
     "Business & Policy": 3,
     "AI & Tech": 1,
     "EV & Auto": 1
   },
   "topSources": {
-    "Apartmenttherapy": 317,
-    "Houzz": 82,
+    "Apartmenttherapy": 324,
+    "Houzz": 83,
     "Remodelista": 75,
     "Witanddelight": 36,
     "Stylebyemilyhenderson": 35,
@@ -20,6 +20,54 @@
   },
   "latestHeadlines": [
     {
+      "id": 603,
+      "title": "Trader Joe’s Is Selling the Most Magical Holiday Flowers (See How They Bloom!)",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/trader-joes-is-selling-the-most-magical-holiday-flowers-see-how-t-603.html",
+      "category": "General"
+    },
+    {
+      "id": 602,
+      "title": "10 Last-Minute Gifts Available for Two-Day Shipping (They’re So Practical!)",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/10-last-minute-gifts-available-for-two-day-shipping-theyre-so-pra-602.html",
+      "category": "General"
+    },
+    {
+      "id": 601,
+      "title": "11 Things Everyone Needs to Keep After 80",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/11-things-everyone-needs-to-keep-after-80-601.html",
+      "category": "General"
+    },
+    {
+      "id": 600,
+      "title": "Breaking: Of All the Kitchen Makeovers I Saw in 2026, My Favorite Cost Just $300",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/breaking-of-all-the-kitchen-makeovers-i-saw-in-2026-my-favorite-c-600.html",
+      "category": "General"
+    },
+    {
+      "id": 599,
+      "title": "The Top 10 New Front Exteriors of 2026 (10 photos)",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/the-top-10-new-front-exteriors-of-2026-10-photos-599.html",
+      "category": "General"
+    },
+    {
+      "id": 598,
+      "title": "She Used a Canopy Bed to Make This Cramped Bedroom Look Twice as Substantial",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/she-used-a-canopy-bed-to-make-this-cramped-bedroom-look-twice-as--598.html",
+      "category": "General"
+    },
+    {
+      "id": 597,
+      "title": "I Never Open Stockings on Christmas Day — I Celebrate This Quirky Tradition Instead",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/i-never-open-stockings-on-christmas-day-i-celebrate-this-quirky-t-597.html",
+      "category": "General"
+    },
+    {
+      "id": 596,
+      "title": "The Underrated Flower a Celebrity Florist Swears By for Christmas",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/the-underrated-flower-a-celebrity-florist-swears-by-for-christmas-596.html",
+      "category": "General"
+    },
+    {
       "id": 595,
       "title": "Latest Update: 10 Tips for Building Better Relationships With Other Pros (10 photos)",
       "url": "https://railfansday.github.io/tipsandtrick/artikel/latest-update-10-tips-for-building-better-relationships-with-othe-595.html",
@@ -29,54 +77,6 @@
       "id": 594,
       "title": "Current Obsessions: On the Solstice",
       "url": "https://railfansday.github.io/tipsandtrick/artikel/current-obsessions-on-the-solstice-594.html",
-      "category": "General"
-    },
-    {
-      "id": 593,
-      "title": "Breaking: 8 Home Projects Perfect for Holiday Downtime (8 photos)",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/breaking-8-home-projects-perfect-for-holiday-downtime-8-photos-593.html",
-      "category": "General"
-    },
-    {
-      "id": 592,
-      "title": "Industry News: My Favorite Places To Shop Small In Portland – Design Forward Gifts, Furniture, And Home Decor (More Shops Added!)",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/industry-news-my-favorite-places-to-shop-small-in-portland-design-592.html",
-      "category": "General"
-    },
-    {
-      "id": 591,
-      "title": "This “Tiny” Kitchen Had No Room for an Oven or Stove Until a Clever Renovation",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/this-tiny-kitchen-had-no-room-for-an-oven-or-stove-until-a-clever-591.html",
-      "category": "General"
-    },
-    {
-      "id": 590,
-      "title": "A Teeny-Tiny Bathroom Got a Fresh Coat of Paint and Instantly Feels Larger",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/a-teeny-tiny-bathroom-got-a-fresh-coat-of-paint-and-instantly-fee-590.html",
-      "category": "General"
-    },
-    {
-      "id": 589,
-      "title": "Breaking: I Turned My Storage Ottoman into an Instant Guest Room Closet",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/breaking-i-turned-my-storage-ottoman-into-an-instant-guest-room-c-589.html",
-      "category": "General"
-    },
-    {
-      "id": 588,
-      "title": "You’d Never Guess Gwyneth Paltrow’s Go-To Candle Gift — It’s Totally Unexpected",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/youd-never-guess-gwyneth-paltrows-go-to-candle-gift-its-totally-u-588.html",
-      "category": "General"
-    },
-    {
-      "id": 587,
-      "title": "7 Unexpected Small-Space Solutions That Inspired Me This Year (and How to Copy!)",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/7-unexpected-small-space-solutions-that-inspired-me-this-year-and-587.html",
-      "category": "General"
-    },
-    {
-      "id": 586,
-      "title": "I Put a Toilet Paper Holder in My Closet, and It’s Brilliant",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/i-put-a-toilet-paper-holder-in-my-closet-and-its-brilliant-586.html",
       "category": "General"
     }
   ]
