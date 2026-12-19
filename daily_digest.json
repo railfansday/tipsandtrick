@@ -1,24 +1,48 @@
 {
-  "generatedAt": "2026-12-19T03:58:45.951598",
-  "totalArticles": 591,
+  "generatedAt": "2026-12-19T11:31:41.380321",
+  "totalArticles": 595,
   "categoryBreakdown": {
-    "General": 586,
+    "General": 590,
     "Business & Policy": 3,
     "AI & Tech": 1,
     "EV & Auto": 1
   },
   "topSources": {
     "Apartmenttherapy": 317,
-    "Houzz": 80,
-    "Remodelista": 74,
+    "Houzz": 82,
+    "Remodelista": 75,
     "Witanddelight": 36,
-    "Stylebyemilyhenderson": 34,
+    "Stylebyemilyhenderson": 35,
     "Chrislovesjulia": 19,
     "Jenniferrizzo": 14,
     "Themakerista": 10,
     "Jacquelynclark": 7
   },
   "latestHeadlines": [
+    {
+      "id": 595,
+      "title": "Latest Update: 10 Tips for Building Better Relationships With Other Pros (10 photos)",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/latest-update-10-tips-for-building-better-relationships-with-othe-595.html",
+      "category": "General"
+    },
+    {
+      "id": 594,
+      "title": "Current Obsessions: On the Solstice",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/current-obsessions-on-the-solstice-594.html",
+      "category": "General"
+    },
+    {
+      "id": 593,
+      "title": "Breaking: 8 Home Projects Perfect for Holiday Downtime (8 photos)",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/breaking-8-home-projects-perfect-for-holiday-downtime-8-photos-593.html",
+      "category": "General"
+    },
+    {
+      "id": 592,
+      "title": "Industry News: My Favorite Places To Shop Small In Portland – Design Forward Gifts, Furniture, And Home Decor (More Shops Added!)",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/industry-news-my-favorite-places-to-shop-small-in-portland-design-592.html",
+      "category": "General"
+    },
     {
       "id": 591,
       "title": "This “Tiny” Kitchen Had No Room for an Oven or Stove Until a Clever Renovation",
@@ -53,30 +77,6 @@
       "id": 586,
       "title": "I Put a Toilet Paper Holder in My Closet, and It’s Brilliant",
       "url": "https://railfansday.github.io/tipsandtrick/artikel/i-put-a-toilet-paper-holder-in-my-closet-and-its-brilliant-586.html",
-      "category": "General"
-    },
-    {
-      "id": 585,
-      "title": "This Is the Rudest Thing You Can Do When Hosting Overnight Guests",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/this-is-the-rudest-thing-you-can-do-when-hosting-overnight-guests-585.html",
-      "category": "General"
-    },
-    {
-      "id": 584,
-      "title": "Costco Is Selling a 3-Piece Away Luggage Set You Can’t Find Anywhere Else",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/costco-is-selling-a-3-piece-away-luggage-set-you-cant-find-anywhe-584.html",
-      "category": "General"
-    },
-    {
-      "id": 583,
-      "title": "Industry News: I Tried the Viral “15-Inch” Method to Make My Bed (But Was It Worth the Effort?)",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/industry-news-i-tried-the-viral-15-inch-method-to-make-my-bed-but-583.html",
-      "category": "General"
-    },
-    {
-      "id": 582,
-      "title": "Industry News: Quince’s Last-Minute Gift Section Has Been My Lifesaver This Holiday (You Can Get Free Delivery by December 24!)",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/industry-news-quinces-last-minute-gift-section-has-been-my-lifesa-582.html",
       "category": "General"
     }
   ]
