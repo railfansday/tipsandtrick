@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-18T21:42:00.234095",
-  "totalArticles": 590,
+  "generatedAt": "2026-12-19T03:58:45.951598",
+  "totalArticles": 591,
   "categoryBreakdown": {
-    "General": 585,
+    "General": 586,
     "Business & Policy": 3,
     "AI & Tech": 1,
     "EV & Auto": 1
   },
   "topSources": {
-    "Apartmenttherapy": 316,
+    "Apartmenttherapy": 317,
     "Houzz": 80,
     "Remodelista": 74,
     "Witanddelight": 36,
@@ -19,6 +19,12 @@
     "Jacquelynclark": 7
   },
   "latestHeadlines": [
+    {
+      "id": 591,
+      "title": "This “Tiny” Kitchen Had No Room for an Oven or Stove Until a Clever Renovation",
+      "url": "https://railfansday.github.io/tipsandtrick/artikel/this-tiny-kitchen-had-no-room-for-an-oven-or-stove-until-a-clever-591.html",
+      "category": "General"
+    },
     {
       "id": 590,
       "title": "A Teeny-Tiny Bathroom Got a Fresh Coat of Paint and Instantly Feels Larger",
@@ -71,12 +77,6 @@
       "id": 582,
       "title": "Industry News: Quince’s Last-Minute Gift Section Has Been My Lifesaver This Holiday (You Can Get Free Delivery by December 24!)",
       "url": "https://railfansday.github.io/tipsandtrick/artikel/industry-news-quinces-last-minute-gift-section-has-been-my-lifesa-582.html",
-      "category": "General"
-    },
-    {
-      "id": 581,
-      "title": "The 10 Most Popular New Bedrooms of 2026 (10 photos)",
-      "url": "https://railfansday.github.io/tipsandtrick/artikel/the-10-most-popular-new-bedrooms-of-2026-10-photos-581.html",
       "category": "General"
     }
   ]
